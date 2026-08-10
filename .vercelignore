@@ -1,0 +1,17 @@
+# Vercel does not read .gitignore, so this has to repeat it.
+# Without this the CLI uploads ~2.1GB: node_modules, every 1080p capture in
+# shots/, the blind A/B sheets in compare/, and the Kingdom Rush reference
+# screenshots — none of which the build needs.
+node_modules
+dist
+
+# Capture harness output and internal-only art references.
+shots
+compare
+reference
+
+# Not needed to build the client.
+docs
+tools
+*.log
+.DS_Store
